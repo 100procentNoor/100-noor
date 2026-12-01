@@ -6,7 +6,7 @@ export const site = {
   name: "100%Noor",
   slogan: "Knutselkriebels tot achter je oor!",
   email: "hallo@100noor.be",
-  instagram: "https://www.instagram.com/100noor/",
+  instagram: "https://www.instagram.com/100procentnoor/",
 };
 
 export const nav = [
