@@ -29,18 +29,18 @@ export const Route = createFileRoute("/kindergrime-glittertattoos")({
 });
 
 const gallery: { src: string; label: string; color: BrandColor; pos?: string }[] = [
-  { src: photos.bloemen, label: "bloemen", color: "orange" },
-  { src: photos.skelet, label: "skelet", color: "blue" },
-  { src: photos.eenhoorn, label: "eenhoorn", color: "yellow" },
-  { src: photos.vlinder, label: "vlinder", color: "lilac" },
-  { src: konijn.url, label: "konijntje", color: "green", pos: "center 40%" },
-  { src: halloween.url, label: "halloween", color: "orange", pos: "center 20%" },
-  { src: bloemenmasker.url, label: "bloemenmasker", color: "blue" },
-  { src: rozeEenhoorn.url, label: "roze eenhoorn", color: "yellow", pos: "center 20%" },
-  { src: robotmasker.url, label: "robotmasker", color: "lilac", pos: "center 15%" },
-  { src: rozen.url, label: "rozen", color: "green", pos: "center 25%" },
-  { src: vosje.url, label: "vosje", color: "orange", pos: "center 35%" },
-  { src: eenhoornRozen.url, label: "eenhoorn & rozen", color: "lilac", pos: "40% center" },
+  { src: photos.bloemen, label: "\n", color: "orange" },
+  { src: photos.skelet, label: "\n", color: "blue" },
+  { src: photos.eenhoorn, label: "\n", color: "yellow" },
+  { src: photos.vlinder, label: "\n", color: "lilac" },
+  { src: konijn.url, label: "\n", color: "green", pos: "center 40%" },
+  { src: halloween.url, label: "\n", color: "orange", pos: "center 20%" },
+  { src: bloemenmasker.url, label: "\n", color: "blue" },
+  { src: rozeEenhoorn.url, label: "\n", color: "yellow", pos: "center 20%" },
+  { src: robotmasker.url, label: "\n", color: "lilac", pos: "center 15%" },
+  { src: rozen.url, label: "\n", color: "green", pos: "center 25%" },
+  { src: vosje.url, label: "\n", color: "orange", pos: "center 35%" },
+  { src: eenhoornRozen.url, label: "\n", color: "lilac", pos: "40% center" },
 ];
 
 function Page() {
