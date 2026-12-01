@@ -45,7 +45,7 @@ function Page() {
             color="lilac"
             items={[
               { title: "Begeleide workshop", text: "Een vaste groep, een vast moment, en samen werken we stap voor stap naar een eindresultaat. Max. capaciteit: 15 kinderen." },
-              { title: "Vrije inloop", text: "Kinderen komen en gaan wanneer ze willen. Ideaal voor markten en grote feesten. Max. capaciteit: 30 kinderen." },
+              { title: "Vrije inloop", text: "Kinderen komen en gaan wanneer ze willen. Ideaal voor markten en grote feesten. Max. capaciteit: 30 kinderen.\n\n\nToch meer kinderen op jouw evenement? Doe gerust een aanvraag en ik bekijk of het wat er alsnog mogelijk is!" },
             ]}
           />
         </div>
