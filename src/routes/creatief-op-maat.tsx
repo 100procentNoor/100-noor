@@ -19,7 +19,7 @@ export const Route = createFileRoute("/creatief-op-maat")({
 });
 
 const items = [
-  { title: "Naai- en borduurwerk", text: "Een naam op een knuffel, een uniek kussen of een hersteld lievelingsstuk." },
+  { title: "Naai- en borduurwerk", text: "Een naam op een knuffel, een uniek kussen of een leuk geboortegeschenkje" },
   { title: "Kostuums", text: "Verkleedkleren voor carnaval, een themafeest of een toneelstuk." },
   { title: "Gepersonaliseerde cadeautjes", text: "Een persoonlijk geschenk dat je nergens anders vindt." },
   { title: "Geboortekaartjes", text: "Een kaartje dat helemaal bij jullie kleintje past." },
