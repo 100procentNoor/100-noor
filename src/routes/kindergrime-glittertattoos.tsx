@@ -51,7 +51,7 @@ function Page() {
         <p>Grime kan als onderdeel van een kinderfeestje, of apart op een familiefeest of iets groter evenement.</p>
       </PageIntro>
       <section className="mx-auto mt-24 max-w-6xl px-5">
-        <h2 className="text-5xl">Een greep uit mijn werk</h2>
+        <h2 className="text-5xl">100%mooi door 100%Noor</h2>
         <ul className="mt-12 grid grid-cols-2 gap-8 md:grid-cols-4">
           {gallery.map((g) => (
             <li key={g.label} className="text-center">
