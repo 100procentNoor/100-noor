@@ -3,6 +3,7 @@ import { FeatureList, PageIntro } from "@/components/site/PageIntro";
 import { Dot } from "@/components/site/Dot";
 import { photos } from "@/components/site/photos";
 import { ContactCta } from "@/components/site/ContactCta";
+import { PhotoMarquee } from "@/components/site/PhotoMarquee";
 
 export const Route = createFileRoute("/knutseltafels-workshops")({
   head: () => ({
@@ -49,6 +50,7 @@ function Page() {
           />
         </div>
       </section>
+      <PhotoMarquee />
       <ContactCta />
     </>
   );

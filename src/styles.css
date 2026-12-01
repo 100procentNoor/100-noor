@@ -178,3 +178,9 @@
 @layer base {
   h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing: 0; line-height: 1.05; color: var(--color-primary); }
 }
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-50% - 0.625rem)); }
+}
+.marquee { animation: marquee 50s linear infinite; }

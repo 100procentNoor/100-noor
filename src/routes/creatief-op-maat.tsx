@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { FeatureList, PageIntro } from "@/components/site/PageIntro";
 import { photos } from "@/components/site/photos";
 import { ContactCta } from "@/components/site/ContactCta";
+import { PhotoMarquee } from "@/components/site/PhotoMarquee";
 
 export const Route = createFileRoute("/creatief-op-maat")({
   head: () => ({
@@ -35,6 +36,7 @@ function Page() {
         <h2 className="text-5xl">Waarmee ik je kan helpen</h2>
         <div className="mt-10"><FeatureList items={items} color="orange" /></div>
       </section>
+      <PhotoMarquee />
       <ContactCta title="Heb je een idee?" text="Beschrijf kort wat je zoekt en tegen wanneer. Dan kijk ik wat mogelijk is." />
     </>
   );

@@ -3,6 +3,7 @@ import { PageIntro } from "@/components/site/PageIntro";
 import { photos } from "@/components/site/photos";
 import { brandBg } from "@/components/site/brand";
 import { ContactCta } from "@/components/site/ContactCta";
+import { PhotoMarquee } from "@/components/site/PhotoMarquee";
 import type { BrandColor } from "@/content/site";
 
 export const Route = createFileRoute("/kindergrime-glittertattoos")({
@@ -46,6 +47,7 @@ function Page() {
           ))}
         </ul>
       </section>
+      <PhotoMarquee />
       <ContactCta />
     </>
   );

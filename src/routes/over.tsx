@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PageIntro } from "@/components/site/PageIntro";
 import { photos } from "@/components/site/photos";
 import { ContactCta } from "@/components/site/ContactCta";
+import { PhotoMarquee } from "@/components/site/PhotoMarquee";
 import { site } from "@/content/site";
 
 export const Route = createFileRoute("/over")({
@@ -27,6 +28,7 @@ function Page() {
         <p>Ik werk persoonlijk en met aandacht voor elk detail. Elk feestje en elke opdracht is voor mij een nieuw avontuur.</p>
         <p className="font-script">{site.slogan}</p>
       </PageIntro>
+      <PhotoMarquee />
       <ContactCta />
     </>
   );

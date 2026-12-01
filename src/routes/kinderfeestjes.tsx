@@ -3,6 +3,7 @@ import { FeatureList, PageIntro } from "@/components/site/PageIntro";
 import { photos } from "@/components/site/photos";
 import { PhotoWithCircle } from "@/components/site/PhotoCircle";
 import { ContactCta } from "@/components/site/ContactCta";
+import { PhotoMarquee } from "@/components/site/PhotoMarquee";
 
 export const Route = createFileRoute("/kinderfeestjes")({
   head: () => ({
@@ -40,6 +41,7 @@ function Page() {
       <section className="mx-auto mt-20 max-w-6xl px-5">
         <PhotoWithCircle src={photos.feest} alt="Kinderen knutselen op een feestje" color="orange" title="knutselen" note={<>ik breng alles mee,<br />jij geniet mee!</>} circle="bottom-right" className="aspect-[16/10]" />
       </section>
+      <PhotoMarquee />
       <ContactCta title="Plan je een feestje?" text="Laat me weten wanneer, voor hoeveel kinderen en welk thema je in gedachten hebt." />
     </>
   );
