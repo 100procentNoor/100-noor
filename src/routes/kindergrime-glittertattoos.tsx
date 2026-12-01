@@ -46,7 +46,7 @@ const gallery: { src: string; label: string; color: BrandColor; pos?: string }[]
 function Page() {
   return (
     <>
-      <PageIntro eyebrow="Kindergrime & glittertattoos" title="kindergrime op jouw feest" color="green" photo={photos.portret} photoAlt="Noor met bloemengrime">
+      <PageIntro eyebrow="Kindergrime & glittertattoos" title="Kindergrime op jouw feest" color="green" photo={photos.portret} photoAlt="Noor met bloemengrime">
         <p>Een stoere tijger, een sierlijke regenboog of een glimmende glittertattoo. Ik werk met huidvriendelijke producten die je makkelijk weer afwast.</p>
         <p>Grime kan als onderdeel van een kinderfeestje, of apart op een familiefeest of iets groter evenement.</p>
       </PageIntro>
