@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-export function ContactCta({ title = "zullen we samen iets moois bedenken?", text = "Vertel me waar je aan denkt. Ik antwoord meestal binnen een paar dagen." }: { title?: string; text?: string }) {
+export function ContactCta({ title = "Zullen we samen iets moois bedenken?", text = "Vertel me waar je aan denkt. Ik antwoord meestal binnen een paar dagen." }: { title?: string; text?: string }) {
   return (
     <section className="px-5 pt-24">
       <div className="relative mx-auto max-w-5xl overflow-hidden rounded-[2.5rem] bg-brand-green px-8 py-16 text-center text-primary-foreground md:py-20">

@@ -22,7 +22,7 @@ export const Route = createFileRoute("/over")({
 function Page() {
   return (
     <>
-      <PageIntro eyebrow="Over mij" title="hallo, ik ben noor" color="lilac" photo={photos.portret} photoAlt="Portret van Noor">
+      <PageIntro eyebrow="Over mij" title="Hallo, ik ben Noor" color="lilac" photo={photos.portret} photoAlt="Portret van Noor">
         <p>Zolang ik me kan herinneren, ben ik aan het knutselen, naaien en verzinnen. Een lege doos was voor mij nooit zomaar een doos.</p>
         <p>Die liefde voor creativiteit wilde ik delen. Zo ontstond 100%Noor: een kleine zaak waar ik kinderen (en hun ouders) laat ontdekken hoeveel plezier je beleeft aan zelf iets maken.</p>
         <p>Ik werk persoonlijk en met aandacht voor elk detail. Elk feestje en elke opdracht is voor mij een nieuw avontuur.</p>

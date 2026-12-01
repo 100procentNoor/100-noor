@@ -4,7 +4,7 @@ export type BrandColor = "blue" | "orange" | "yellow" | "lilac" | "green";
 
 export const site = {
   name: "100%Noor",
-  slogan: "Knutselkriebels tot achter je oor!",
+  slogan: "100%Noor, Knutselkriebels tot achter je oor!",
   email: "hallo@100noor.be",
 };
 
