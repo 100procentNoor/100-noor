@@ -91,7 +91,7 @@ function Index() {
       <section className="mx-auto mt-32 grid max-w-6xl items-center gap-12 px-5 md:grid-cols-2">
         <PhotoWithCircle src={photos.maat} alt="Noor aan het knutselen met een kind" color="lilac" title="over mij" className="aspect-[4/5]" />
         <div>
-          <h2 className="text-5xl">persoonlijk, van begin tot eind</h2>
+          <h2 className="text-5xl">Persoonlijk, van begin tot eind</h2>
           <p className="mt-5 text-lg leading-relaxed text-foreground/80">
             100%Noor is geen groot bedrijf. Ik werk alleen, en dat merk je: ik denk mee over jullie thema, maak de
             materialen zelf klaar en sta er op de dag zelf ook echt. Jij geniet mee, ik zorg voor de rest.
