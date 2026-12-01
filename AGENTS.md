@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All site copy lives in src/content/site.ts or the route files, Dutch (Flemish), first person — so Noor can edit text in one place.
+- Brand colors are tokens (brand-blue/orange/yellow/lilac/green) taken from the logo; never add other hues.
+- Contact form inserts via server function with supabaseAdmin into contact_submissions; table has RLS on with no public policies — submissions are never readable from the browser.
+- Photo slots use PhotoPlaceholder until real photos are supplied.

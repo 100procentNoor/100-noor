@@ -10,33 +10,116 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CreatiefOpMaatRouteImport } from './routes/creatief-op-maat'
+import { Route as KinderfeestjesRouteImport } from './routes/kinderfeestjes'
+import { Route as KindergrimeGlittertattoosRouteImport } from './routes/kindergrime-glittertattoos'
+import { Route as KnutseltafelsWorkshopsRouteImport } from './routes/knutseltafels-workshops'
+import { Route as OverRouteImport } from './routes/over'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CreatiefOpMaatRoute = CreatiefOpMaatRouteImport.update({
+  id: '/creatief-op-maat',
+  path: '/creatief-op-maat',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KinderfeestjesRoute = KinderfeestjesRouteImport.update({
+  id: '/kinderfeestjes',
+  path: '/kinderfeestjes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KindergrimeGlittertattoosRoute =
+  KindergrimeGlittertattoosRouteImport.update({
+    id: '/kindergrime-glittertattoos',
+    path: '/kindergrime-glittertattoos',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KnutseltafelsWorkshopsRoute = KnutseltafelsWorkshopsRouteImport.update({
+  id: '/knutseltafels-workshops',
+  path: '/knutseltafels-workshops',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OverRoute = OverRouteImport.update({
+  id: '/over',
+  path: '/over',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/creatief-op-maat': typeof CreatiefOpMaatRoute
+  '/kinderfeestjes': typeof KinderfeestjesRoute
+  '/kindergrime-glittertattoos': typeof KindergrimeGlittertattoosRoute
+  '/knutseltafels-workshops': typeof KnutseltafelsWorkshopsRoute
+  '/over': typeof OverRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/creatief-op-maat': typeof CreatiefOpMaatRoute
+  '/kinderfeestjes': typeof KinderfeestjesRoute
+  '/kindergrime-glittertattoos': typeof KindergrimeGlittertattoosRoute
+  '/knutseltafels-workshops': typeof KnutseltafelsWorkshopsRoute
+  '/over': typeof OverRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/contact': typeof ContactRoute
+  '/creatief-op-maat': typeof CreatiefOpMaatRoute
+  '/kinderfeestjes': typeof KinderfeestjesRoute
+  '/kindergrime-glittertattoos': typeof KindergrimeGlittertattoosRoute
+  '/knutseltafels-workshops': typeof KnutseltafelsWorkshopsRoute
+  '/over': typeof OverRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/contact'
+    | '/creatief-op-maat'
+    | '/kinderfeestjes'
+    | '/kindergrime-glittertattoos'
+    | '/knutseltafels-workshops'
+    | '/over'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/contact'
+    | '/creatief-op-maat'
+    | '/kinderfeestjes'
+    | '/kindergrime-glittertattoos'
+    | '/knutseltafels-workshops'
+    | '/over'
+  id:
+    | '__root__'
+    | '/'
+    | '/contact'
+    | '/creatief-op-maat'
+    | '/kinderfeestjes'
+    | '/kindergrime-glittertattoos'
+    | '/knutseltafels-workshops'
+    | '/over'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ContactRoute: typeof ContactRoute
+  CreatiefOpMaatRoute: typeof CreatiefOpMaatRoute
+  KinderfeestjesRoute: typeof KinderfeestjesRoute
+  KindergrimeGlittertattoosRoute: typeof KindergrimeGlittertattoosRoute
+  KnutseltafelsWorkshopsRoute: typeof KnutseltafelsWorkshopsRoute
+  OverRoute: typeof OverRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +131,59 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/creatief-op-maat': {
+      id: '/creatief-op-maat'
+      path: '/creatief-op-maat'
+      fullPath: '/creatief-op-maat'
+      preLoaderRoute: typeof CreatiefOpMaatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kinderfeestjes': {
+      id: '/kinderfeestjes'
+      path: '/kinderfeestjes'
+      fullPath: '/kinderfeestjes'
+      preLoaderRoute: typeof KinderfeestjesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kindergrime-glittertattoos': {
+      id: '/kindergrime-glittertattoos'
+      path: '/kindergrime-glittertattoos'
+      fullPath: '/kindergrime-glittertattoos'
+      preLoaderRoute: typeof KindergrimeGlittertattoosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/knutseltafels-workshops': {
+      id: '/knutseltafels-workshops'
+      path: '/knutseltafels-workshops'
+      fullPath: '/knutseltafels-workshops'
+      preLoaderRoute: typeof KnutseltafelsWorkshopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/over': {
+      id: '/over'
+      path: '/over'
+      fullPath: '/over'
+      preLoaderRoute: typeof OverRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ContactRoute: ContactRoute,
+  CreatiefOpMaatRoute: CreatiefOpMaatRoute,
+  KinderfeestjesRoute: KinderfeestjesRoute,
+  KindergrimeGlittertattoosRoute: KindergrimeGlittertattoosRoute,
+  KnutseltafelsWorkshopsRoute: KnutseltafelsWorkshopsRoute,
+  OverRoute: OverRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
