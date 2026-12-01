@@ -46,3 +46,7 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## HANDOVER FOR THE BROTHER
+
+Hosting on Cloudflare Workers and moving the `100noor.be` DNS: [.github/cloudflare/RUNBOOK.md](.github/cloudflare/RUNBOOK.md).
