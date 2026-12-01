@@ -44,8 +44,8 @@ function Page() {
           <FeatureList
             color="lilac"
             items={[
-              { title: "Begeleide workshop", text: "Een vaste groep, een vast moment, en samen werken we stap voor stap naar een eindresultaat." },
-              { title: "Vrije inloop", text: "Kinderen komen en gaan wanneer ze willen. Ideaal voor markten en grote feesten." },
+              { title: "Begeleide workshop", text: "Een vaste groep, een vast moment, en samen werken we stap voor stap naar een eindresultaat. Max. capaciteit: 15 kinderen." },
+              { title: "Vrije inloop", text: "Kinderen komen en gaan wanneer ze willen. Ideaal voor markten en grote feesten. Max. capaciteit: 30 kinderen." },
             ]}
           />
         </div>
