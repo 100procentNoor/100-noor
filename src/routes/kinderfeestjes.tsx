@@ -23,7 +23,7 @@ const parts = [
   { title: "Speurtocht of zoektocht", text: "Een avontuur met raadsels en opdrachten, binnen of buiten." },
   { title: "Spelletjes en opdrachten", text: "Leuke spelletjes waarbij iedereen mee kan doen, groot of klein. Alle activiteiten zijn uitgewerkt op maat van de feestvarkens." },
   { title: "Creatieve knutselactiviteit", text: "Elk kind maakt iets om mee naar huis te nemen." },
-  { title: "Interactief voorleesmoment", text: "Een interactief voorleesmoment in het gekozen thema van het feestje." },
+  { title: "Interactief voorleesmoment", text: "Een interactief voorleesmoment in het gekozen thema van het feestje. Noor brengt allerlei leuke boeken mee, de jarige mag kiezen welk zal worden voorgelezen." },
   { title: "Kindergrime en/of glittertattoos", text: "Als kers op de taart, tovert Noor een mooi schminkje op ieder kind dat dit wenst. Of liever een vleugje glitter?" },
   { title: "Bestaand thema of volledig op maat", text: "Piraten, eenhoorns, ruimte… of een thema dat je graag wilt laten uitwerken door Noor." },
 ];
