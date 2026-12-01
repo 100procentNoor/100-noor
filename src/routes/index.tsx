@@ -28,12 +28,12 @@ function Index() {
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 pt-12 md:grid-cols-[1fr_1.05fr] md:pt-20">
         <div>
           <h1 className="text-6xl md:text-8xl">
-            welkom bij <span className="text-brand-orange">100%</span>noor
+            Welkom bij <span className="text-brand-orange">100%</span>noor
           </h1>
           <p className="mt-5 font-script text-3xl text-brand-green">{site.slogan}</p>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-foreground/80">
             Ik ben Noor. Ik kom met mijn koffers vol knutselgerief naar jullie feest of evenement, en zorg dat de kinderen
-            met rode wangen en een zelfgemaakt kunstwerk naar huis gaan.
+            met blije snoetjes en een zelfgemaakt kunstwerk naar huis gaan.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link to="/contact" className="rounded-full bg-brand-orange px-7 py-3.5 font-bold text-primary-foreground transition-transform hover:scale-105">
@@ -55,7 +55,7 @@ function Index() {
       </section>
 
       <section className="mx-auto mt-32 max-w-6xl px-5">
-        <h2 className="text-5xl md:text-6xl">wat ik doe</h2>
+        <h2 className="text-5xl md:text-6xl">Wat ik doe</h2>
         <ul className="mt-12 grid gap-8 sm:grid-cols-2">
           {offers.map((o) => (
             <li key={o.to}>

@@ -4,7 +4,7 @@ export type BrandColor = "blue" | "orange" | "yellow" | "lilac" | "green";
 
 export const site = {
   name: "100%Noor",
-  slogan: "100%Noor, Knutselkriebels tot achter je oor!",
+  slogan: "Knutselkriebels tot achter je oor!",
   email: "hallo@100noor.be",
 };
 
@@ -32,7 +32,7 @@ export const offers = [
     color: "lilac" as BrandColor,
     title: "Knutseltafels & workshops",
     short: "knutseltafels",
-    text: "Een creatieve hoek op je communie, huwelijk, markt of evenement.",
+    text: "Een creatieve knutseltafel op je lente-of communiefeest, huwelijk, markt of evenement.",
   },
   {
     to: "/kindergrime-glittertattoos",
@@ -48,7 +48,7 @@ export const offers = [
     color: "yellow" as BrandColor,
     title: "Creatief op maat",
     short: "op maat",
-    text: "Naaiwerk, kostuums, geboortekaartjes en cadeautjes met een persoonlijk tintje.",
+    text: "Naaiwerk, geboortekaartjes en cadeautjes met een persoonlijk tintje.",
   },
 ] as const;
 
