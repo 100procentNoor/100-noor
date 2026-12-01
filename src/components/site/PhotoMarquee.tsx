@@ -25,7 +25,7 @@ export function PhotoMarquee() {
   return (
     <section aria-label="Foto's van feestjes en workshops" className="mt-24">
       <div className="mx-auto mb-6 flex max-w-6xl items-center justify-between gap-4 px-5">
-        <h2 className="text-4xl">een kijkje achter de schermen</h2>
+        <h2 className="text-4xl">Een kijkje achter de schermen</h2>
         <button
           type="button"
           onClick={() => setPlaying((p) => !p)}
