@@ -29,8 +29,8 @@ const items = [
 function Page() {
   return (
     <>
-      <PageIntro eyebrow="Creatief op maat" title="ontwerp op maat" color="yellow" photo={photos.maat} photoAlt="Noor werkt aan een creatief ontwerp">
-        <p>Naast feestjes en workshops maak ik ook persoonlijke creatieve opdrachten. Vertel me je idee, en ik denk mee over hoe we het kunnen maken.</p>
+      <PageIntro eyebrow="Creatief op maat" title="Ontwerp op maat" color="yellow" photo={photos.maat} photoAlt="Noor werkt aan een creatief ontwerp">
+        <p>Naast feestjes en workshops werk ik ook graag aan persoonlijke creatieve opdrachten. Van knutsels, naaiprojecten, borduursels, digitale ontwerpen zoals geboortekaarten tot doopsuikers....er is heel veel mogelijk...{"\n"}Vertel me je idee, en ik denk mee over hoe we het kunnen maken!</p>
       </PageIntro>
       <section className="mx-auto mt-24 max-w-6xl px-5">
         <h2 className="text-5xl">Waarmee ik je kan helpen</h2>
