@@ -31,7 +31,7 @@ const parts = [
 function Page() {
   return (
     <>
-      <PageIntro eyebrow="Kinderfeestjes" title="themafeest" color="blue" photo={photos.thema} photoAlt="Verklede kinderen op een prinsessenfeest">
+      <PageIntro eyebrow="Kinderfeestjes" title="Themafeest" color="blue" photo={photos.thema} photoAlt="Verklede kinderen op een prinsessenfeest">
         <p>Ik kom bij jullie thuis of op een plek die we afspreken, en breng alle nodige materialen mee. Jullie hoeven niets voor te bereiden.</p>
         <p>Samen kiezen we wat bij jullie kind past. Daarna neem ik het over, zodat jij gewoon mee kan genieten.</p>
         <p className="text-base leading-relaxed">Op zaterdag of zondag van 14u-17u.<br />Ieder themafeestje wordt uitgewerkt voor 10 feestbeesten. Iets meer of minder kinderen is bespreekbaar, maar veel meer vergt een andere feestformule.</p>
