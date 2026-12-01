@@ -8,7 +8,7 @@ export function ContactCta({ title = "zullen we samen iets moois bedenken?", tex
         <span aria-hidden className="absolute -bottom-20 -right-10 size-56 rounded-full bg-brand-lilac" />
         <div className="relative">
           <h2 className="text-4xl text-current md:text-5xl">{title}</h2>
-          <p className="mx-auto mt-4 max-w-xl font-script text-base">{text}</p>
+          <p className="mx-auto mt-4 max-w-xl font-script text-2xl">{text}</p>
           <Link to="/contact" className="mt-8 inline-block rounded-full bg-background px-8 py-3.5 font-bold text-primary transition-transform hover:scale-105">
             Doe een aanvraag
           </Link>

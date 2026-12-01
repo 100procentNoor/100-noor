@@ -30,7 +30,7 @@ function Index() {
           <h1 className="text-6xl md:text-8xl">
             welkom bij <span className="text-brand-orange">100%</span>noor
           </h1>
-          <p className="mt-5 font-script text-xl text-brand-green">{site.slogan}</p>
+          <p className="mt-5 font-script text-3xl text-brand-green">{site.slogan}</p>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-foreground/80">
             Ik ben Noor. Ik kom met mijn koffers vol knutselgerief naar jullie feest of evenement, en zorg dat de kinderen
             met rode wangen en een zelfgemaakt kunstwerk naar huis gaan.
@@ -74,12 +74,12 @@ function Index() {
       <section className="mt-32 overflow-hidden bg-brand-orange py-20 text-primary-foreground">
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="text-6xl text-current md:text-7xl">thema's</h2>
-          <p className="mt-3 max-w-xl font-script text-base">Ik heb al heel wat thema's uitgewerkt, maar sta zeker open voor nieuwe ideetjes!</p>
+          <p className="mt-3 max-w-xl font-script text-2xl">Ik heb al heel wat thema's uitgewerkt, maar sta zeker open voor nieuwe ideetjes!</p>
           <ul className="mt-12 flex flex-wrap justify-center gap-4">
             {themes.map((t, i) => {
               const c = themeColors[i % themeColors.length] ?? "blue";
               return (
-                <li key={t} className={`flex size-32 items-center justify-center rounded-full p-4 text-center font-script text-sm leading-snug md:size-40 md:text-base ${brandBg[c]} ${brandText[c]}`}>
+                <li key={t} className={`flex size-32 items-center justify-center rounded-full p-4 text-center font-script text-lg leading-snug md:size-40 md:text-xl ${brandBg[c]} ${brandText[c]}`}>
                   {t}
                 </li>
               );

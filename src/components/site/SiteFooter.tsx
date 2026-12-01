@@ -6,8 +6,8 @@ export function SiteFooter() {
     <footer className="mt-24 bg-primary text-primary-foreground">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-3">
         <div>
-          <p className="font-display text-3xl font-extrabold">100%noor</p>
-          <p className="mt-2 font-script text-sm text-brand-yellow">{site.slogan}</p>
+          <p className="font-display text-3xl font-semibold">100%noor</p>
+          <p className="mt-2 font-script text-lg text-brand-yellow">{site.slogan}</p>
         </div>
         <ul className="space-y-2 text-sm">
           {nav.map((n) => (

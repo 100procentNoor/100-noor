@@ -8,7 +8,7 @@ export function PageIntro({ eyebrow, title, color, photo, photoAlt, children }: 
     <section className={`${brandBg[color]} ${brandText[color]} overflow-hidden`}>
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-2 md:py-24">
         <div>
-          <p className="font-script text-base opacity-90">{eyebrow}</p>
+          <p className="font-script text-2xl opacity-90">{eyebrow}</p>
           <h1 className="mt-4 text-5xl text-current md:text-7xl">{title}</h1>
           <div className="mt-8 space-y-4 text-lg leading-relaxed opacity-95">{children}</div>
         </div>

@@ -33,4 +33,4 @@ use the editor.
 - All site copy lives in src/content/site.ts or the route files, Dutch (Flemish), first person — so Noor can edit text in one place.
 - Brand colors are tokens (brand-blue/orange/yellow/lilac/green) taken from the logo; never add other hues.
 - Contact form inserts via server function with supabaseAdmin into contact_submissions; table has RLS on with no public policies — submissions are never readable from the browser.
-- Real photos are Lovable assets mapped in src/components/site/photos.ts; style follows Noor's Instagram: photos with big solid logo-color circles, Sniglet lowercase headings, Playwrite BE VLG script notes.
+- Real photos are Lovable assets mapped in src/components/site/photos.ts; style follows Noor's Instagram: photos with big solid logo-color circles, Fredoka semibold lowercase headings, Caveat handwritten notes.
