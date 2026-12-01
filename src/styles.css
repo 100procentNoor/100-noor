@@ -71,6 +71,7 @@
   --color-surface: var(--surface);
   --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
   --font-script: "Playwrite BE VLG", cursive;
+  --font-display: "Sniglet", "Nunito", sans-serif;
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
@@ -175,5 +176,5 @@
 }
 
 @layer base {
-  h1, h2, h3 { font-weight: 800; letter-spacing: -0.01em; color: var(--color-primary); }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 800; letter-spacing: 0; line-height: 1.05; color: var(--color-primary); }
 }

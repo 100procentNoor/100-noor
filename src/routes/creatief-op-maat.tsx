@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { FeatureList, PageIntro } from "@/components/site/PageIntro";
+import { photos } from "@/components/site/photos";
 import { ContactCta } from "@/components/site/ContactCta";
 
 export const Route = createFileRoute("/creatief-op-maat")({
@@ -27,12 +28,12 @@ const items = [
 function Page() {
   return (
     <>
-      <PageIntro eyebrow="Creatief op maat" title="Iets maken dat helemaal van jou is" color="blue" photo="creatief maatwerk">
+      <PageIntro eyebrow="Creatief op maat" title="ontwerp op maat" color="yellow" photo={photos.maat} photoAlt="Noor werkt aan een creatief ontwerp">
         <p>Naast feestjes en workshops maak ik ook persoonlijke creatieve opdrachten. Vertel me je idee, en ik denk mee over hoe we het kunnen maken.</p>
       </PageIntro>
       <section className="mx-auto mt-24 max-w-6xl px-5">
-        <h2 className="text-3xl">Waarmee ik je kan helpen</h2>
-        <div className="mt-10"><FeatureList items={items} color="blue" /></div>
+        <h2 className="text-5xl">Waarmee ik je kan helpen</h2>
+        <div className="mt-10"><FeatureList items={items} color="orange" /></div>
       </section>
       <ContactCta title="Heb je een idee?" text="Beschrijf kort wat je zoekt en tegen wanneer. Dan kijk ik wat mogelijk is." />
     </>

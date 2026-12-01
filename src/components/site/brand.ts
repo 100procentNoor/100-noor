@@ -15,3 +15,11 @@ export const brandSoftBg: Record<BrandColor, string> = {
   lilac: "bg-brand-lilac/20",
   green: "bg-brand-green/15",
 };
+
+export const brandText: Record<BrandColor, string> = {
+  blue: "text-primary-foreground",
+  orange: "text-primary-foreground",
+  yellow: "text-primary",
+  lilac: "text-primary-foreground",
+  green: "text-primary-foreground",
+};

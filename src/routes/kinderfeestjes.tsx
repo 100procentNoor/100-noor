@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { FeatureList, PageIntro } from "@/components/site/PageIntro";
-import { PhotoPlaceholder } from "@/components/site/PhotoPlaceholder";
+import { photos } from "@/components/site/photos";
+import { PhotoWithCircle } from "@/components/site/PhotoCircle";
 import { ContactCta } from "@/components/site/ContactCta";
 
 export const Route = createFileRoute("/kinderfeestjes")({
@@ -28,18 +29,16 @@ const parts = [
 function Page() {
   return (
     <>
-      <PageIntro eyebrow="Kinderfeestjes" title="Een feestje waar ze nog lang over praten" color="orange" photo="kinderfeestje aan huis">
+      <PageIntro eyebrow="Kinderfeestjes" title="themafeest" color="blue" photo={photos.thema} photoAlt="Verklede kinderen op een prinsessenfeest">
         <p>Ik kom bij jullie thuis of op een plek die we afspreken, en breng alle materialen mee. Jullie hoeven niets voor te bereiden.</p>
         <p>Samen kiezen we wat bij jullie kind past. Daarna neem ik het over, zodat jij gewoon mee kan genieten.</p>
       </PageIntro>
       <section className="mx-auto mt-24 max-w-6xl px-5">
-        <h2 className="text-3xl">Wat er allemaal kan</h2>
+        <h2 className="text-5xl">Wat er allemaal kan</h2>
         <div className="mt-10"><FeatureList items={parts} color="orange" /></div>
       </section>
-      <section className="mx-auto mt-20 grid max-w-6xl gap-6 px-5 sm:grid-cols-3">
-        <PhotoPlaceholder label="speurtocht" color="orange" className="aspect-square" />
-        <PhotoPlaceholder label="knutselen" color="yellow" className="aspect-square" />
-        <PhotoPlaceholder label="taart en thema" color="lilac" className="aspect-square" />
+      <section className="mx-auto mt-20 max-w-6xl px-5">
+        <PhotoWithCircle src={photos.feest} alt="Kinderen knutselen op een feestje" color="orange" title="knutselen" note={<>ik breng alles mee,<br />jij geniet mee!</>} circle="bottom-right" className="aspect-[16/10]" />
       </section>
       <ContactCta title="Plan je een feestje?" text="Laat me weten wanneer, voor hoeveel kinderen en welk thema je in gedachten hebt." />
     </>

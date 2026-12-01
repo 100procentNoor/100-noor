@@ -23,7 +23,7 @@ export function SiteHeader() {
               {n.label}
             </Link>
           ))}
-          <Link to="/contact" className="rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground transition-opacity hover:opacity-90">
+          <Link to="/contact" className="rounded-full bg-brand-orange px-5 py-2.5 text-sm font-bold text-primary-foreground transition-opacity hover:opacity-90">
             Contact
           </Link>
         </nav>

@@ -1,7 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { offers, site } from "@/content/site";
+import { offers, site, themes, type BrandColor } from "@/content/site";
 import { Dot } from "@/components/site/Dot";
-import { PhotoPlaceholder } from "@/components/site/PhotoPlaceholder";
+import { PhotoWithCircle } from "@/components/site/PhotoCircle";
+import { photos } from "@/components/site/photos";
+import { brandBg, brandText } from "@/components/site/brand";
 import { ContactCta } from "@/components/site/ContactCta";
 
 export const Route = createFileRoute("/")({
@@ -18,58 +20,83 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
+const themeColors: BrandColor[] = ["lilac", "yellow", "blue", "green", "lilac", "blue", "yellow", "green", "blue", "lilac", "yellow", "green", "blue", "lilac", "green", "yellow"];
+
 function Index() {
   return (
     <>
-      <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 pt-16 md:grid-cols-[1.05fr_1fr] md:pt-24">
+      <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 pt-12 md:grid-cols-[1fr_1.05fr] md:pt-20">
         <div>
-          <p className="font-script text-lg text-brand-green">{site.slogan}</p>
-          <h1 className="mt-5 text-4xl leading-[1.1] md:text-6xl">Creatieve feestjes en workshops, met de hand gemaakt.</h1>
+          <h1 className="text-6xl md:text-8xl">
+            welkom bij <span className="text-brand-orange">100%</span>noor
+          </h1>
+          <p className="mt-5 font-script text-xl text-brand-green">{site.slogan}</p>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-foreground/80">
             Ik ben Noor. Ik kom met mijn koffers vol knutselgerief naar jullie feest of evenement, en zorg dat de kinderen
             met rode wangen en een zelfgemaakt kunstwerk naar huis gaan.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link to="/contact" className="rounded-full bg-primary px-7 py-3.5 font-bold text-primary-foreground transition-opacity hover:opacity-90">
+            <Link to="/contact" className="rounded-full bg-brand-orange px-7 py-3.5 font-bold text-primary-foreground transition-transform hover:scale-105">
               Doe een aanvraag
             </Link>
-            <Link to="/kinderfeestjes" className="rounded-full border border-primary/25 px-7 py-3.5 font-bold text-primary transition-colors hover:bg-primary/5">
+            <Link to="/kinderfeestjes" className="rounded-full bg-primary px-7 py-3.5 font-bold text-primary-foreground transition-transform hover:scale-105">
               Ontdek de feestjes
             </Link>
           </div>
         </div>
-        <PhotoPlaceholder label="openingsfoto van een feestje" color="orange" className="aspect-[4/5]" />
+        <PhotoWithCircle
+          src={photos.feest}
+          alt="Noor knutselt samen met kinderen op een feest"
+          color="blue"
+          priority
+          note={<>welkom op<br />mijn pagina!</>}
+          className="aspect-[4/5]"
+        />
       </section>
 
-      <section className="mx-auto mt-28 max-w-6xl px-5">
-        <h2 className="text-3xl md:text-4xl">Wat ik doe</h2>
-        <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="mx-auto mt-32 max-w-6xl px-5">
+        <h2 className="text-5xl md:text-6xl">wat ik doe</h2>
+        <ul className="mt-12 grid gap-8 sm:grid-cols-2">
           {offers.map((o) => (
             <li key={o.to}>
               <Link to={o.to} className="group block">
-                <PhotoPlaceholder label={o.title.toLowerCase()} color={o.color} round />
-                <h3 className="mt-5 flex items-center gap-2 text-lg">
-                  <Dot color={o.color} /> {o.title}
-                </h3>
-                <p className="mt-2 text-foreground/75">{o.text}</p>
-                <span className="mt-3 inline-block text-sm font-bold text-primary group-hover:underline">Meer lezen →</span>
+                <PhotoWithCircle src={photos[o.photo]} alt={o.title} color={o.color} title={o.short} className="aspect-[4/3] transition-transform duration-300 group-hover:-translate-y-1" />
+                <p className="mt-5 text-lg text-foreground/80">{o.text}</p>
+                <span className="mt-2 inline-flex items-center gap-2 font-bold text-primary group-hover:underline">
+                  <Dot color={o.color} /> Meer lezen
+                </span>
               </Link>
             </li>
           ))}
         </ul>
       </section>
 
-      <section className="mt-28 bg-surface py-20">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 md:grid-cols-2">
-          <PhotoPlaceholder label="portret van Noor" color="lilac" className="aspect-square" />
-          <div>
-            <h2 className="text-3xl md:text-4xl">Persoonlijk, van begin tot eind</h2>
-            <p className="mt-5 text-lg leading-relaxed text-foreground/80">
-              100%Noor is geen groot bedrijf. Ik werk alleen, en dat merk je: ik denk mee over jullie thema, maak de
-              materialen zelf klaar en sta er op de dag zelf ook echt. Jij geniet mee, ik zorg voor de rest.
-            </p>
-            <Link to="/over" className="mt-6 inline-block font-bold text-primary hover:underline">Meer over mij →</Link>
-          </div>
+      <section className="mt-32 overflow-hidden bg-brand-orange py-20 text-primary-foreground">
+        <div className="mx-auto max-w-6xl px-5">
+          <h2 className="text-6xl text-current md:text-7xl">thema's</h2>
+          <p className="mt-3 max-w-xl font-script text-base">Ik heb al heel wat thema's uitgewerkt, maar sta zeker open voor nieuwe ideetjes!</p>
+          <ul className="mt-12 flex flex-wrap justify-center gap-4">
+            {themes.map((t, i) => {
+              const c = themeColors[i % themeColors.length] ?? "blue";
+              return (
+                <li key={t} className={`flex size-32 items-center justify-center rounded-full p-4 text-center font-script text-sm leading-snug md:size-40 md:text-base ${brandBg[c]} ${brandText[c]}`}>
+                  {t}
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </section>
+
+      <section className="mx-auto mt-32 grid max-w-6xl items-center gap-12 px-5 md:grid-cols-2">
+        <PhotoWithCircle src={photos.maat} alt="Noor aan het knutselen met een kind" color="lilac" title="over mij" className="aspect-[4/5]" />
+        <div>
+          <h2 className="text-5xl">persoonlijk, van begin tot eind</h2>
+          <p className="mt-5 text-lg leading-relaxed text-foreground/80">
+            100%Noor is geen groot bedrijf. Ik werk alleen, en dat merk je: ik denk mee over jullie thema, maak de
+            materialen zelf klaar en sta er op de dag zelf ook echt. Jij geniet mee, ik zorg voor de rest.
+          </p>
+          <Link to="/over" className="mt-6 inline-block rounded-full bg-brand-lilac px-7 py-3.5 font-bold text-primary-foreground transition-transform hover:scale-105">Meer over mij</Link>
         </div>
       </section>
 

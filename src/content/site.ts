@@ -19,26 +19,34 @@ export const nav = [
 export const offers = [
   {
     to: "/kinderfeestjes",
-    color: "orange" as BrandColor,
+    photo: "thema" as const,
+    color: "blue" as BrandColor,
     title: "Kinderfeestjes",
+    short: "kinderfeestjes",
     text: "Een feestje bij jullie thuis, met speurtocht, spelletjes en knutselen. Ik breng alles mee.",
   },
   {
     to: "/knutseltafels-workshops",
-    color: "yellow" as BrandColor,
+    photo: "tafel" as const,
+    color: "lilac" as BrandColor,
     title: "Knutseltafels & workshops",
+    short: "knutseltafels",
     text: "Een creatieve hoek op je communie, huwelijk, markt of evenement.",
   },
   {
     to: "/kindergrime-glittertattoos",
-    color: "lilac" as BrandColor,
+    photo: "portret" as const,
+    color: "green" as BrandColor,
     title: "Kindergrime & glittertattoos",
+    short: "grime & glitter",
     text: "Tijgers, vlinders en sterrenstof. Voor feestjes en evenementen.",
   },
   {
     to: "/creatief-op-maat",
-    color: "blue" as BrandColor,
+    photo: "maat" as const,
+    color: "yellow" as BrandColor,
     title: "Creatief op maat",
+    short: "op maat",
     text: "Naaiwerk, kostuums, geboortekaartjes en cadeautjes met een persoonlijk tintje.",
   },
 ] as const;
@@ -49,4 +57,10 @@ export const activityTypes = [
   "Kindergrime of glittertattoos",
   "Creatief op maat",
   "Iets anders",
+] as const;
+
+export const themes = [
+  "ruimtemissie", "eenhoorns en regenbogen", "circus", "slijmfeest", "lego / ninjago", "voetbal",
+  "ridders, prinsessen en draken", "paard / pony", "superhelden", "dierensafari", "onderwaterwereld",
+  "elfen, feetjes en trollen", "snoepjes-escape", "dino's", "stitch", "jouw idee?",
 ] as const;

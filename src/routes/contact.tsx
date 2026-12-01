@@ -44,8 +44,8 @@ function Page() {
   return (
     <section className="mx-auto grid max-w-6xl gap-14 px-5 pt-16 md:grid-cols-[1fr_1.3fr] md:pt-24">
       <div>
-        <p className="font-script text-brand-green">{site.slogan}</p>
-        <h1 className="mt-4 text-4xl md:text-5xl">Laten we iets moois maken</h1>
+        <p className="font-script text-brand-orange">{site.slogan}</p>
+        <h1 className="mt-4 text-5xl md:text-6xl">laten we iets moois maken</h1>
         <p className="mt-6 text-lg leading-relaxed text-foreground/80">
           Vertel me kort waar je aan denkt. Een aanvraag is helemaal vrijblijvend: ik neem contact met je op en samen bekijken we de mogelijkheden.
         </p>
