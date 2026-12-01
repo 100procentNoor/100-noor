@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Pause, Play } from "lucide-react";
 import { photos } from "./photos";
+import { marqueePhotos } from "./marqueePhotos";
 
 const items = [
   { src: photos.feest, alt: "Knutselen op een feest" },
@@ -11,6 +12,7 @@ const items = [
   { src: photos.maat, alt: "Samen knutselen" },
   { src: photos.skelet, alt: "Skeletgrime" },
   { src: photos.vlinder, alt: "Vlindergrime" },
+  ...marqueePhotos.map((src) => ({ src, alt: "Foto van een feestje of workshop van 100%Noor" })),
 ];
 
 /** Bewegende fotobalk met pauzeknop. Start niet bij bezoekers die minder beweging willen. */

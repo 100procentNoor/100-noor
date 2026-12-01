@@ -16,6 +16,7 @@ import { Route as KinderfeestjesRouteImport } from './routes/kinderfeestjes'
 import { Route as KindergrimeGlittertattoosRouteImport } from './routes/kindergrime-glittertattoos'
 import { Route as KnutseltafelsWorkshopsRouteImport } from './routes/knutseltafels-workshops'
 import { Route as OverRouteImport } from './routes/over'
+import { Route as ReviewsRouteImport } from './routes/reviews'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -53,6 +54,11 @@ const OverRoute = OverRouteImport.update({
   path: '/over',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ReviewsRoute = ReviewsRouteImport.update({
+  id: '/reviews',
+  path: '/reviews',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -62,6 +68,7 @@ export interface FileRoutesByFullPath {
   '/kindergrime-glittertattoos': typeof KindergrimeGlittertattoosRoute
   '/knutseltafels-workshops': typeof KnutseltafelsWorkshopsRoute
   '/over': typeof OverRoute
+  '/reviews': typeof ReviewsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -71,6 +78,7 @@ export interface FileRoutesByTo {
   '/kindergrime-glittertattoos': typeof KindergrimeGlittertattoosRoute
   '/knutseltafels-workshops': typeof KnutseltafelsWorkshopsRoute
   '/over': typeof OverRoute
+  '/reviews': typeof ReviewsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -81,6 +89,7 @@ export interface FileRoutesById {
   '/kindergrime-glittertattoos': typeof KindergrimeGlittertattoosRoute
   '/knutseltafels-workshops': typeof KnutseltafelsWorkshopsRoute
   '/over': typeof OverRoute
+  '/reviews': typeof ReviewsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -92,6 +101,7 @@ export interface FileRouteTypes {
     | '/kindergrime-glittertattoos'
     | '/knutseltafels-workshops'
     | '/over'
+    | '/reviews'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -101,6 +111,7 @@ export interface FileRouteTypes {
     | '/kindergrime-glittertattoos'
     | '/knutseltafels-workshops'
     | '/over'
+    | '/reviews'
   id:
     | '__root__'
     | '/'
@@ -110,6 +121,7 @@ export interface FileRouteTypes {
     | '/kindergrime-glittertattoos'
     | '/knutseltafels-workshops'
     | '/over'
+    | '/reviews'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -120,6 +132,7 @@ export interface RootRouteChildren {
   KindergrimeGlittertattoosRoute: typeof KindergrimeGlittertattoosRoute
   KnutseltafelsWorkshopsRoute: typeof KnutseltafelsWorkshopsRoute
   OverRoute: typeof OverRoute
+  ReviewsRoute: typeof ReviewsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -173,6 +186,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OverRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/reviews': {
+      id: '/reviews'
+      path: '/reviews'
+      fullPath: '/reviews'
+      preLoaderRoute: typeof ReviewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -184,6 +204,7 @@ const rootRouteChildren: RootRouteChildren = {
   KindergrimeGlittertattoosRoute: KindergrimeGlittertattoosRoute,
   KnutseltafelsWorkshopsRoute: KnutseltafelsWorkshopsRoute,
   OverRoute: OverRoute,
+  ReviewsRoute: ReviewsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

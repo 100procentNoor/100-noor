@@ -34,3 +34,5 @@ use the editor.
 - Brand colors are tokens (brand-blue/orange/yellow/lilac/green) taken from the logo; never add other hues.
 - Contact form inserts via server function with supabaseAdmin into contact_submissions; table has RLS on with no public policies — submissions are never readable from the browser.
 - Real photos are Lovable assets mapped in src/components/site/photos.ts; style follows Noor's Instagram: photos with big solid logo-color circles, Fredoka semibold lowercase headings, Caveat handwritten notes.
+- Reviews: public.reviews (RLS on, no public policies), read/insert only via server functions in src/lib/reviews.functions.ts; new reviews are saved approved=false and only approved ones are shown — Noor moderates every review.
+- Marquee photos: every pointer in src/assets/photos/balk/ is picked up automatically via import.meta.glob — add photos by dropping pointers there.

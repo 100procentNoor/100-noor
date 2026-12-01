@@ -14,6 +14,7 @@ export const nav = [
   { to: "/kindergrime-glittertattoos", label: "Grime & glitter" },
   { to: "/creatief-op-maat", label: "Creatief op maat" },
   { to: "/over", label: "Over mij" },
+  { to: "/reviews", label: "Reviews" },
 ] as const;
 
 export const offers = [

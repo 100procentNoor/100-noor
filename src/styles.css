@@ -183,4 +183,4 @@
   from { transform: translateX(0); }
   to { transform: translateX(calc(-50% - 0.625rem)); }
 }
-.marquee { animation: marquee 50s linear infinite; }
+.marquee { animation: marquee 400s linear infinite; }
