@@ -21,18 +21,18 @@ export const Route = createFileRoute("/kinderfeestjes")({
 
 const parts = [
   { title: "Speurtocht of zoektocht", text: "Een avontuur met raadsels en opdrachten, binnen of buiten." },
-  { title: "Spelletjes en opdrachten", text: "Leuke spelletjes waarbij iedereen mee kan doen, groot of klein." },
+  { title: "Spelletjes en opdrachten", text: "Leuke spelletjes waarbij iedereen mee kan doen, groot of klein. Alle activiteiten zijn uitgewerkt op maat van de feestvarkens." },
   { title: "Creatieve knutselactiviteit", text: "Elk kind maakt iets om mee naar huis te nemen." },
-  { title: "Kindergrime en glittertattoos", text: "Als kers op de taart, of als volwaardig onderdeel." },
-  { title: "Bestaand thema of volledig op maat", text: "Piraten, eenhoorns, ruimte… of een thema dat we samen uitwerken." },
+  { title: "Kindergrime en/of glittertattoos", text: "Als kers op de taart, tovert Noor een mooi schminkje op ieder kind dat dit wenst. Of liever een vleugje glitter?" },
+  { title: "Bestaand thema of volledig op maat", text: "Piraten, eenhoorns, ruimte… of een thema dat je graag wilt laten uitwerken door Noor." },
 ];
 
 function Page() {
   return (
     <>
       <PageIntro eyebrow="Kinderfeestjes" title="themafeest" color="blue" photo={photos.thema} photoAlt="Verklede kinderen op een prinsessenfeest">
-        <p>Ik kom bij jullie thuis of op een plek die we afspreken, en breng alle materialen mee. Jullie hoeven niets voor te bereiden.</p>
-        <p>Samen kiezen we wat bij jullie kind past. Daarna neem ik het over, zodat jij gewoon mee kan genieten.</p>
+        <p>Ik kom bij jullie thuis of op een plek die we afspreken, en breng alle nodige materialen mee. Jullie hoeven niets voor te bereiden.</p>
+        <p> Samen kiezen we wat bij jullie kind past. Daarna neem ik het over, zodat jij gewoon mee kan genieten.<br /><br />Op zaterdag of zondag van 14u-17u.<br />Ieder themafeestje wordt uitgewerkt voor 10 feestbeesten. Iets meer of minder kinderen is bespreekbaar, maar veel meer vergt een andere feestformule.</p>
       </PageIntro>
       <section className="mx-auto mt-24 max-w-6xl px-5">
         <h2 className="text-5xl">Wat er allemaal kan</h2>
