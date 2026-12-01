@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "421507e6-f8ee-488c-b785-97b66821ff65",
-  "project_id": "172d739b-27ed-4d37-8a97-46e1da81c2cf",
-  "url": "/__l5e/assets-v1/421507e6-f8ee-488c-b785-97b66821ff65/feest-workshop-38.webp",
-  "r2_key": "a/v1/172d739b-27ed-4d37-8a97-46e1da81c2cf/421507e6-f8ee-488c-b785-97b66821ff65/feest-workshop-38.webp",
-  "original_filename": "feest-workshop-38.webp",
-  "size": 102564,
   "content_type": "image/webp",
-  "created_at": "2026-12-01T19:25:16Z"
+  "created_at": "2026-12-01T19:25:16Z",
+  "original_filename": "feest-workshop-38.webp",
+  "project_id": "ad35acba-f2d3-423c-af02-c756ef3f327b",
+  "r2_key": "a/v1/ad35acba-f2d3-423c-af02-c756ef3f327b/421507e6-f8ee-488c-b785-97b66821ff65/feest-workshop-38.webp",
+  "size": 102564,
+  "url": "/__l5e/assets-v1/421507e6-f8ee-488c-b785-97b66821ff65/feest-workshop-38.webp",
+  "version": 1
 }

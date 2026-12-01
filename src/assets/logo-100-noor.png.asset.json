@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "d8f2c29e-ca38-4bd7-97bc-ece2bb963fb8",
-  "project_id": "172d739b-27ed-4d37-8a97-46e1da81c2cf",
-  "url": "/__l5e/assets-v1/d8f2c29e-ca38-4bd7-97bc-ece2bb963fb8/logo-100-noor.png",
-  "r2_key": "a/v1/172d739b-27ed-4d37-8a97-46e1da81c2cf/d8f2c29e-ca38-4bd7-97bc-ece2bb963fb8/logo-100-noor.png",
-  "original_filename": "logo-100-noor.png",
-  "size": 240459,
   "content_type": "image/png",
-  "created_at": "2026-12-01T18:36:17Z"
+  "created_at": "2026-12-01T18:36:17Z",
+  "original_filename": "logo-100-noor.png",
+  "project_id": "ad35acba-f2d3-423c-af02-c756ef3f327b",
+  "r2_key": "a/v1/ad35acba-f2d3-423c-af02-c756ef3f327b/d8f2c29e-ca38-4bd7-97bc-ece2bb963fb8/logo-100-noor.png",
+  "size": 240459,
+  "url": "/__l5e/assets-v1/d8f2c29e-ca38-4bd7-97bc-ece2bb963fb8/logo-100-noor.png",
+  "version": 1
 }
