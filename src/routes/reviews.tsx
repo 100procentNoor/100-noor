@@ -59,7 +59,7 @@ function Page() {
   return (
     <section className="mx-auto max-w-6xl px-5 pt-16 md:pt-24">
       <p className="font-script text-2xl text-brand-orange">{site.slogan}</p>
-      <h1 className="mt-4 text-5xl md:text-7xl">wat anderen vertellen</h1>
+      <h1 className="mt-4 text-5xl md:text-7xl">Wat anderen vertellen</h1>
 
       {reviews.length === 0 ? (
         <p className="mt-8 text-lg text-foreground/80">Hier verschijnen binnenkort de eerste reviews. Was jij er al bij? Laat hieronder iets weten!</p>
