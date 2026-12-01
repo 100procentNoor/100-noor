@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Instagram, Menu, X } from "lucide-react";
 import logo from "@/assets/logo-100-noor.png.asset.json";
-import { nav } from "@/content/site";
+import { nav, site } from "@/content/site";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -26,6 +26,15 @@ export function SiteHeader() {
           <Link to="/contact" className="rounded-full bg-brand-orange px-5 py-2.5 text-sm font-bold text-primary-foreground transition-opacity hover:opacity-90">
             Contact
           </Link>
+          <a
+            href={site.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="100%Noor op Instagram"
+            className="rounded-full p-2 text-primary transition-colors hover:bg-primary/5"
+          >
+            <Instagram className="size-5" />
+          </a>
         </nav>
         <button
           type="button"
@@ -51,6 +60,15 @@ export function SiteHeader() {
           <Link to="/contact" onClick={() => setOpen(false)} className="mt-3 inline-block rounded-full bg-primary px-6 py-3 font-bold text-primary-foreground">
             Contact
           </Link>
+          <a
+            href={site.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 flex items-center gap-2 text-sm font-semibold text-primary"
+          >
+            <Instagram className="size-5" aria-hidden />
+            Volg mij op Instagram
+          </a>
         </nav>
       )}
     </header>

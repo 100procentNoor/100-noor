@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { Instagram } from "lucide-react";
 import { nav, site } from "@/content/site";
 
 export function SiteFooter() {
@@ -8,6 +9,15 @@ export function SiteFooter() {
         <div>
           <p className="font-display text-3xl font-semibold">100%noor</p>
           <p className="mt-2 font-script text-lg text-brand-yellow">{site.slogan}</p>
+          <a
+            href={site.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 inline-flex items-center gap-2 text-sm font-semibold opacity-85 transition-opacity hover:opacity-100"
+          >
+            <Instagram className="size-5" aria-hidden />
+            Volg mij op Instagram
+          </a>
         </div>
         <ul className="space-y-2 text-sm">
           {nav.map((n) => (
