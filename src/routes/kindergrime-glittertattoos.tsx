@@ -32,7 +32,7 @@ function Page() {
     <>
       <PageIntro eyebrow="Kindergrime & glittertattoos" title="kindergrime op jouw feest" color="green" photo={photos.portret} photoAlt="Noor met bloemengrime">
         <p>Een stoere tijger, een sierlijke vlinder of een glimmende glittertattoo. Ik werk met huidvriendelijke producten die je makkelijk weer afwast.</p>
-        <p>Grime kan als onderdeel van een kinderfeestje, of apart op een evenement.</p>
+        <p>Grime kan als onderdeel van een kinderfeestje, of apart op een familiefeest of iets groter evenement.</p>
       </PageIntro>
       <section className="mx-auto mt-24 max-w-6xl px-5">
         <h2 className="text-5xl">Een greep uit mijn werk</h2>
