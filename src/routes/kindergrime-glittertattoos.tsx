@@ -47,7 +47,7 @@ function Page() {
   return (
     <>
       <PageIntro eyebrow="Kindergrime & glittertattoos" title="kindergrime op jouw feest" color="green" photo={photos.portret} photoAlt="Noor met bloemengrime">
-        <p>Een stoere tijger, een sierlijke vlinder of een glimmende glittertattoo. Ik werk met huidvriendelijke producten die je makkelijk weer afwast.</p>
+        <p>Een stoere tijger, een sierlijke regenboog of een glimmende glittertattoo. Ik werk met huidvriendelijke producten die je makkelijk weer afwast.</p>
         <p>Grime kan als onderdeel van een kinderfeestje, of apart op een familiefeest of iets groter evenement.</p>
       </PageIntro>
       <section className="mx-auto mt-24 max-w-6xl px-5">
